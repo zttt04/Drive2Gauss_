@@ -196,5 +196,4 @@ weights, external software, nuScenes data, and derived artifacts remain
 subject to their respective terms. nuScenes data and the mini-sample are
 subject to the [nuScenes terms of use](https://www.nuscenes.org/terms-of-use).
 Read [`docs/third_party_notices.md`](docs/third_party_notices.md) before
-redistributing code, weights, or data. Do not commit checkpoints, generated
-data, logs, or videos.
+redistributing code, weights, or data.
